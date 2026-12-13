@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560">
+<style>.lbl{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;fill:#dbe5ee} .num{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;fill:#6f8599} .bus{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;font-weight:600} .pin{fill:#c98a4b} .ln{stroke-width:2;stroke-dasharray:4 5;animation:flow 1.4s linear infinite} @keyframes flow{to{stroke-dashoffset:-18}}</style>
+<rect width="1000" height="560" rx="14" fill="#0b1724"/>
+<pattern id="d" width="20" height="20" patternUnits="userSpaceOnUse">
+<circle cx="1" cy="1" r="1" fill="#1a2f44"/>
+</pattern>
+<rect width="1000" height="560" rx="14" fill="url(#d)"/>
+<rect x="350.0" y="130.0" width="300" height="300" rx="10" fill="#111d2a" stroke="#34495e" stroke-width="2"/>
+<circle cx="372.0" cy="152.0" r="7" fill="#22364a"/>
+<g style="font-family:'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle">
+<text x="500" y="258" font-size="22" font-weight="700" fill="#eef3f7" letter-spacing="3">VAMSI-ECE26</text>
+<text x="500" y="288" font-size="13" fill="#8fa5b9" letter-spacing="1">EMBEDDED &amp; PCB ENGINEER</text>
+<text x="500" y="314" font-size="12" fill="#5f768b">B.E. ECE · CGPA 8.62 · 2026</text>
+<text x="500" y="338" font-size="12" fill="#5f768b">Bengaluru, IN</text>
+</g>
+<rect x="336.0" y="167.85714285714286" width="14" height="10" class="pin"/>
+<line x1="200.0" y1="172.85714285714286" x2="332.0" y2="172.85714285714286" stroke="#ffb366" class="ln" opacity=".7"/>
+<text x="190.0" y="177.85714285714286" text-anchor="end" class="lbl">KiCad</text>
+<text x="358.0" y="176.85714285714286" class="num">1</text>
+<rect x="336.0" y="210.71428571428572" width="14" height="10" class="pin"/>
+<line x1="200.0" y1="215.71428571428572" x2="332.0" y2="215.71428571428572" stroke="#ffb366" class="ln" opacity=".7"/>
+<text x="190.0" y="220.71428571428572" text-anchor="end" class="lbl">Altium Designer</text>
+<text x="358.0" y="219.71428571428572" class="num">2</text>
+<rect x="336.0" y="253.57142857142856" width="14" height="10" class="pin"/>
+<line x1="200.0" y1="258.57142857142856" x2="332.0" y2="258.57142857142856" stroke="#ffb366" class="ln" opacity=".7"/>
+<text x="190.0" y="263.57142857142856" text-anchor="end" class="lbl">Schematic Capture</text>
+<text x="358.0" y="262.57142857142856" class="num">3</text>
+<rect x="336.0" y="296.42857142857144" width="14" height="10" class="pin"/>
+<line x1="200.0" y1="301.42857142857144" x2="332.0" y2="301.42857142857144" stroke="#ffb366" class="ln" opacity=".7"/>
+<text x="190.0" y="306.42857142857144" text-anchor="end" class="lbl">Multilayer Routing</text>
+<text x="358.0" y="305.42857142857144" class="num">4</text>
+<rect x="336.0" y="339.2857142857143" width="14" height="10" class="pin"/>
+<line x1="200.0" y1="344.2857142857143" x2="332.0" y2="344.2857142857143" stroke="#ffb366" class="ln" opacity=".7"/>
+<text x="190.0" y="349.2857142857143" text-anchor="end" class="lbl">DRC / Gerber / BOM</text>
+<text x="358.0" y="348.2857142857143" class="num">5</text>
+<rect x="336.0" y="382.1428571428571" width="14" height="10" class="pin"/>
+<line x1="200.0" y1="387.1428571428571" x2="332.0" y2="387.1428571428571" stroke="#ffb366" class="ln" opacity=".7"/>
+<text x="190.0" y="392.1428571428571" text-anchor="end" class="lbl">Board Bring-up</text>
+<text x="358.0" y="391.1428571428571" class="num">6</text>
+<rect x="405.0" y="430.0" width="10" height="14" class="pin"/>
+<line x1="410.0" y1="448.0" x2="410.0" y2="500.0" stroke="#c792ea" class="ln" opacity=".7"/>
+<text x="410.0" y="520.0" text-anchor="middle" class="bus" fill="#c792ea">GSM</text>
+<text x="410.0" y="422.0" text-anchor="middle" class="num">7</text>
+<rect x="465.0" y="430.0" width="10" height="14" class="pin"/>
+<line x1="470.0" y1="448.0" x2="470.0" y2="500.0" stroke="#c792ea" class="ln" opacity=".7"/>
+<text x="470.0" y="520.0" text-anchor="middle" class="bus" fill="#c792ea">GPS</text>
+<text x="470.0" y="422.0" text-anchor="middle" class="num">8</text>
+<rect x="525.0" y="430.0" width="10" height="14" class="pin"/>
+<line x1="530.0" y1="448.0" x2="530.0" y2="500.0" stroke="#c792ea" class="ln" opacity=".7"/>
+<text x="530.0" y="520.0" text-anchor="middle" class="bus" fill="#c792ea">OpenCV</text>
+<text x="530.0" y="422.0" text-anchor="middle" class="num">9</text>
+<rect x="585.0" y="430.0" width="10" height="14" class="pin"/>
+<line x1="590.0" y1="448.0" x2="590.0" y2="500.0" stroke="#c792ea" class="ln" opacity=".7"/>
+<text x="590.0" y="520.0" text-anchor="middle" class="bus" fill="#c792ea">Git</text>
+<text x="590.0" y="422.0" text-anchor="middle" class="num">10</text>
+<rect x="650.0" y="382.14285714285717" width="14" height="10" class="pin"/>
+<line x1="668.0" y1="387.14285714285717" x2="800.0" y2="387.14285714285717" stroke="#7ee0a3" class="ln" opacity=".7"/>
+<text x="810.0" y="392.14285714285717" class="lbl">Arduino</text>
+<text x="642.0" y="391.14285714285717" text-anchor="end" class="num">11</text>
+<rect x="650.0" y="339.2857142857143" width="14" height="10" class="pin"/>
+<line x1="668.0" y1="344.2857142857143" x2="800.0" y2="344.2857142857143" stroke="#7ee0a3" class="ln" opacity=".7"/>
+<text x="810.0" y="349.2857142857143" class="lbl">STM32</text>
+<text x="642.0" y="348.2857142857143" text-anchor="end" class="num">12</text>
+<rect x="650.0" y="296.42857142857144" width="14" height="10" class="pin"/>
+<line x1="668.0" y1="301.42857142857144" x2="800.0" y2="301.42857142857144" stroke="#7ee0a3" class="ln" opacity=".7"/>
+<text x="810.0" y="306.42857142857144" class="lbl">ESP32 / ESP32-S3</text>
+<text x="642.0" y="305.42857142857144" text-anchor="end" class="num">13</text>
+<rect x="650.0" y="253.57142857142856" width="14" height="10" class="pin"/>
+<line x1="668.0" y1="258.57142857142856" x2="800.0" y2="258.57142857142856" stroke="#6cc6ff" class="ln" opacity=".7"/>
+<text x="810.0" y="263.57142857142856" class="lbl">Python</text>
+<text x="642.0" y="262.57142857142856" text-anchor="end" class="num">14</text>
+<rect x="650.0" y="210.71428571428572" width="14" height="10" class="pin"/>
+<line x1="668.0" y1="215.71428571428572" x2="800.0" y2="215.71428571428572" stroke="#6cc6ff" class="ln" opacity=".7"/>
+<text x="810.0" y="220.71428571428572" class="lbl">C / C++</text>
+<text x="642.0" y="219.71428571428572" text-anchor="end" class="num">15</text>
+<rect x="650.0" y="167.8571428571429" width="14" height="10" class="pin"/>
+<line x1="668.0" y1="172.8571428571429" x2="800.0" y2="172.8571428571429" stroke="#6cc6ff" class="ln" opacity=".7"/>
+<text x="810.0" y="177.8571428571429" class="lbl">Embedded C</text>
+<text x="642.0" y="176.8571428571429" text-anchor="end" class="num">16</text>
+<rect x="585.0" y="116.0" width="10" height="14" class="pin"/>
+<line x1="590.0" y1="112.0" x2="590.0" y2="60.0" stroke="#c792ea" class="ln" opacity=".7"/>
+<text x="590.0" y="50.0" text-anchor="middle" class="bus" fill="#c792ea">Wi-Fi</text>
+<text x="590.0" y="146.0" text-anchor="middle" class="num">17</text>
+<rect x="525.0" y="116.0" width="10" height="14" class="pin"/>
+<line x1="530.0" y1="112.0" x2="530.0" y2="60.0" stroke="#c792ea" class="ln" opacity=".7"/>
+<text x="530.0" y="50.0" text-anchor="middle" class="bus" fill="#c792ea">SPI</text>
+<text x="530.0" y="146.0" text-anchor="middle" class="num">18</text>
+<rect x="465.0" y="116.0" width="10" height="14" class="pin"/>
+<line x1="470.0" y1="112.0" x2="470.0" y2="60.0" stroke="#c792ea" class="ln" opacity=".7"/>
+<text x="470.0" y="50.0" text-anchor="middle" class="bus" fill="#c792ea">I2C</text>
+<text x="470.0" y="146.0" text-anchor="middle" class="num">19</text>
+<rect x="405.0" y="116.0" width="10" height="14" class="pin"/>
+<line x1="410.0" y1="112.0" x2="410.0" y2="60.0" stroke="#c792ea" class="ln" opacity=".7"/>
+<text x="410.0" y="50.0" text-anchor="middle" class="bus" fill="#c792ea">UART</text>
+<text x="410.0" y="146.0" text-anchor="middle" class="num">20</text>
+<rect x="30" y="450" width="12" height="12" rx="2" fill="#ffb366"/>
+<text x="50" y="460" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#8fa5b9">PCB / Hardware</text>
+<rect x="30" y="474" width="12" height="12" rx="2" fill="#6cc6ff"/>
+<text x="50" y="484" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#8fa5b9">Firmware / Software</text>
+<rect x="30" y="498" width="12" height="12" rx="2" fill="#7ee0a3"/>
+<text x="50" y="508" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#8fa5b9">Microcontrollers</text>
+<rect x="30" y="522" width="12" height="12" rx="2" fill="#c792ea"/>
+<text x="50" y="532" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#8fa5b9">Interfaces / Tools</text>
+<text x="970" y="536" text-anchor="end" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#4f667b">Fig. 1 — Skills pinout (top view)</text>
+</svg>
